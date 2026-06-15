@@ -1,0 +1,8 @@
+Name: Rashi Gupta
+
+Skills:
+Python
+Java
+SQL
+HTML
+CSS
